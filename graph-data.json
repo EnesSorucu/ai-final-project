@@ -1,0 +1,110 @@
+{
+  "nodes": [
+    "Istanbul", "Bursa", "Ankara", "Izmir", "Antalya", 
+    "Eskisehir", "Konya", "Trabzon", "Samsun", "Adana", 
+    "Gaziantep", "Erzurum", "Diyarbakir", "Van", "Kayseri"
+  ],
+  "edges": {
+    "Istanbul": [
+      {"node": "Bursa", "weight": 3}, 
+      {"node": "Ankara", "weight": 5},
+      {"node": "Samsun", "weight": 10}
+    ],
+    "Bursa": [
+      {"node": "Istanbul", "weight": 3}, 
+      {"node": "Izmir", "weight": 4}, 
+      {"node": "Eskisehir", "weight": 2}
+    ],
+    "Izmir": [
+      {"node": "Bursa", "weight": 4}, 
+      {"node": "Antalya", "weight": 7}
+    ],
+    "Eskisehir": [
+      {"node": "Bursa", "weight": 2}, 
+      {"node": "Ankara", "weight": 3}, 
+      {"node": "Antalya", "weight": 6},
+      {"node": "Konya", "weight": 4}
+    ],
+    "Ankara": [
+      {"node": "Istanbul", "weight": 5}, 
+      {"node": "Eskisehir", "weight": 3},
+      {"node": "Konya", "weight": 3},
+      {"node": "Samsun", "weight": 5},
+      {"node": "Kayseri", "weight": 3}
+    ],
+    "Antalya": [
+      {"node": "Izmir", "weight": 7}, 
+      {"node": "Eskisehir", "weight": 6}, 
+      {"node": "Konya", "weight": 4},
+      {"node": "Adana", "weight": 9}
+    ],
+    "Konya": [
+      {"node": "Ankara", "weight": 3},
+      {"node": "Eskisehir", "weight": 4},
+      {"node": "Antalya", "weight": 4},
+      {"node": "Adana", "weight": 4},
+      {"node": "Kayseri", "weight": 4}
+    ],
+    "Samsun": [
+      {"node": "Istanbul", "weight": 10},
+      {"node": "Ankara", "weight": 5},
+      {"node": "Trabzon", "weight": 4},
+      {"node": "Kayseri", "weight": 7}
+    ],
+    "Trabzon": [
+      {"node": "Samsun", "weight": 4},
+      {"node": "Erzurum", "weight": 5}
+    ],
+    "Kayseri": [
+      {"node": "Ankara", "weight": 3},
+      {"node": "Konya", "weight": 4},
+      {"node": "Samsun", "weight": 7},
+      {"node": "Adana", "weight": 4},
+      {"node": "Gaziantep", "weight": 5},
+      {"node": "Erzurum", "weight": 7}
+    ],
+    "Adana": [
+      {"node": "Antalya", "weight": 9},
+      {"node": "Konya", "weight": 4},
+      {"node": "Kayseri", "weight": 4},
+      {"node": "Gaziantep", "weight": 2}
+    ],
+    "Gaziantep": [
+      {"node": "Adana", "weight": 2},
+      {"node": "Kayseri", "weight": 5},
+      {"node": "Diyarbakir", "weight": 3}
+    ],
+    "Diyarbakir": [
+      {"node": "Gaziantep", "weight": 3},
+      {"node": "Erzurum", "weight": 6},
+      {"node": "Van", "weight": 5}
+    ],
+    "Erzurum": [
+      {"node": "Trabzon", "weight": 5},
+      {"node": "Kayseri", "weight": 7},
+      {"node": "Diyarbakir", "weight": 6},
+      {"node": "Van", "weight": 4}
+    ],
+    "Van": [
+      {"node": "Diyarbakir", "weight": 5},
+      {"node": "Erzurum", "weight": 4}
+    ]
+  },
+  "coordinates": {
+    "Istanbul": [41.0082, 28.9784],
+    "Bursa": [40.1885, 29.0610],
+    "Izmir": [38.4192, 27.1287],
+    "Eskisehir": [39.7667, 30.5256],
+    "Antalya": [36.8969, 30.7133],
+    "Ankara": [39.9334, 32.8597],
+    "Konya": [37.8667, 32.4833],
+    "Samsun": [41.2867, 36.33],
+    "Trabzon": [41.0028, 39.7167],
+    "Kayseri": [38.7312, 35.4787],
+    "Adana": [37.0000, 35.3213],
+    "Gaziantep": [37.0662, 37.3833],
+    "Erzurum": [39.9000, 41.2700],
+    "Diyarbakir": [37.9144, 40.2306],
+    "Van": [38.4891, 43.4089]
+  }
+}

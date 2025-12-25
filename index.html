@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Türkiye Rota AI</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <div class="sidebar">
+            <div class="sidebar-content">
+                <div class="header">
+                    <h2><i class="fa-solid fa-map-location-dot"></i> Route Planner</h2>
+                </div>
+
+                <div class="status-box">
+                    <div class="step">
+                        <i class="fa-solid fa-play"></i>
+                        <span id="start-display">Start Not Selected</span>
+                    </div>
+                    <div class="line"></div>
+                    <div class="step">
+                        <i class="fa-solid fa-flag-checkered"></i>
+                        <span id="end-display">Destination Not Selected</span>
+                    </div>
+                </div>
+
+                <div style="margin:10px 0;">
+                    <button id="add-node-sidebar-btn" class="small-btn">Add Node</button>
+                </div>
+
+                <div id="user-nodes-section" style="margin:8px 0;">
+                    <small><b>Saved Nodes</b></small>
+                    <div id="user-nodes-list" style="margin-top:6px;"></div>
+                </div>
+                <div style="margin:8px 0;">
+                    <small><b>Search Algorithm</b></small>
+                    <div class="algo-select">
+                        <label><input type="radio" name="algo" value="dijkstra" checked> Dijkstra</label>
+                        <label><input type="radio" name="algo" value="astar"> A*</label>
+                    </div>
+                </div>
+
+                <div id="result-panel" class="hidden">
+                    
+                    <details class="custom-accordion" open>
+                        <summary><i class="fa-solid fa-chart-pie"></i> Route Statistics</summary>
+                        <div class="accordion-content">
+                            <div class="summary-grid">
+                                <div class="info-card blue">
+                                    <small>Total Time</small>
+                                    <strong id="time-display">0 hr</strong>
+                                </div>
+                                <div class="info-card blue">
+                                    <small>Distance Between</small>
+                                    <strong id="stops-display">0 km</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="custom-accordion" open>
+                        <summary><i class="fa-solid fa-tachometer-alt"></i> Estimated Time (select speed)</summary>
+                        <div class="accordion-content">
+                            <div class="speed-control">
+                                <label for="speed-input">Speed (km/h):</label>
+                                <input id="speed-input" type="number" min="10" max="200" step="5" value="60" />
+                            </div>
+                            <div class="eta-display">
+                                <small>Estimated Time</small>
+                                <strong id="eta-display">0 min</strong>
+                            </div>
+                            <div style="margin-top:8px;"></div>
+                        </div>
+                    </details>
+
+                </div>
+            </div>
+
+            <button onclick="resetApp()" class="reset-btn">
+                <i class="fa-solid fa-rotate-left"></i> Reset
+            </button>
+        </div>
+
+        <div id="map"></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="dijkstra.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
